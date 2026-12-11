@@ -1,6 +1,8 @@
 # Cycle-1-----1-Simulation-of-star-topology-network
 # 🖧 Network Simulation using Cisco Packet Tracer
+**Name : Nancy Caroleine P R**
 
+**Reg No : 212223060181**
 ## 🎯 AIM
 To simulate a network with topology using Cisco Packet Tracer and verify connectivity between computers using ICMP.
 
